@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "FSOR worked example: joint workload placement and optical routing under sovereignty and sustainability constraints"
+authors:
+  - family-names: Cruzes
+    given-names: Sergio
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/USER/fsor-worked-example"
+keywords:
+  - mixed-integer linear programming
+  - carbon-aware scheduling
+  - optical networks
+  - AI infrastructure sovereignty
