@@ -1,0 +1,116 @@
+{
+  "rtt_ms": {
+    "DE": 0.5,
+    "FR": 6.8,
+    "GB": 9.3
+  },
+  "mean_ci": {
+    "DE": 372.0,
+    "FR": 64.0,
+    "GB": 226.0
+  },
+  "n_workloads": 47,
+  "carbon": {
+    "status": "Optimal",
+    "solve_s": 0.14,
+    "emissions_t": 846.8,
+    "latency_violation_wh": 504,
+    "jurisdiction_violation_wh": 378,
+    "link_overload_slot_sites": 238,
+    "water_permit_days_exceeded": 7,
+    "water_excess_m3": 1595.0,
+    "differs_from_fsor_wh": 1260,
+    "differs_from_fsor_pct": 100.0
+  },
+  "network": {
+    "status": "Optimal",
+    "solve_s": 0.06,
+    "emissions_t": 1253.9,
+    "latency_violation_wh": 0,
+    "jurisdiction_violation_wh": 40,
+    "link_overload_slot_sites": 0,
+    "water_permit_days_exceeded": 7,
+    "water_excess_m3": 1595.0,
+    "differs_from_fsor_wh": 447,
+    "differs_from_fsor_pct": 35.5
+  },
+  "fsor": {
+    "status": "Optimal",
+    "solve_s": 0.05,
+    "emissions_t": 1481.2,
+    "latency_violation_wh": 0,
+    "jurisdiction_violation_wh": 0,
+    "link_overload_slot_sites": 0,
+    "water_permit_days_exceeded": 0,
+    "water_excess_m3": 0.0
+  },
+  "total_workload_hours_fsor": 1260,
+  "rolling_fsor": {
+    "emissions_t": 1481.2,
+    "latency_violation_wh": 0,
+    "jurisdiction_violation_wh": 0,
+    "link_overload_slot_sites": 0,
+    "water_permit_days_exceeded": 0,
+    "water_excess_m3": 0.0,
+    "solve_median_s": 0.006,
+    "solve_p95_s": 0.009,
+    "solve_max_s": 0.01
+  },
+  "scale": [
+    {
+      "sites": 10,
+      "workloads": 200,
+      "horizon_slots": 6,
+      "status": "Optimal",
+      "solve_s": 2.75,
+      "gap": 0.0091,
+      "feasible_found": true,
+      "binaries": 10760,
+      "rows": 5129
+    },
+    {
+      "sites": 20,
+      "workloads": 500,
+      "horizon_slots": 6,
+      "status": "Optimal",
+      "solve_s": 64.47,
+      "gap": 0.0064,
+      "feasible_found": true,
+      "binaries": 53680,
+      "rows": 21932
+    },
+    {
+      "sites": 10,
+      "workloads": 200,
+      "horizon_slots": 24,
+      "status": "Optimal",
+      "solve_s": 254.22,
+      "gap": 0.0095,
+      "feasible_found": true,
+      "binaries": 38990,
+      "rows": 22224
+    },
+    {
+      "sites": 20,
+      "workloads": 500,
+      "horizon_slots": 12,
+      "status": "Time limit reached",
+      "solve_s": 300.03,
+      "gap": 0.0371,
+      "feasible_found": true,
+      "binaries": 104140,
+      "rows": 47310
+    },
+    {
+      "sites": 40,
+      "workloads": 1000,
+      "horizon_slots": 6,
+      "status": "Time limit reached",
+      "solve_s": 300.09,
+      "gap": 0.0264,
+      "feasible_found": true,
+      "binaries": 215840,
+      "rows": 85255
+    }
+  ]
+}
