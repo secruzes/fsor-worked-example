@@ -1,5 +1,10 @@
 # FSOR worked example
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25419900.svg)](https://doi.org/10.5281/zenodo.25419900)
+
+Archived release v1.0: [10.5281/zenodo.25419900](https://doi.org/10.5281/zenodo.25419900)
+(all versions: [10.5281/zenodo.25419899](https://doi.org/10.5281/zenodo.25419899)).
+
 Code and data for the worked example in *AI Infrastructure Sovereignty* (S. Cruzes,
 manuscript submitted to Sustainable Computing: Informatics and Systems). The code solves the
 Feasible Sovereign Operating Region (FSOR) model, a time-indexed mixed-integer linear program

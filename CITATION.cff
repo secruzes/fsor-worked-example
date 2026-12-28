@@ -5,9 +5,17 @@ authors:
   - family-names: Cruzes
     given-names: Sergio
 version: 1.0.0
+doi: 10.5281/zenodo.25419900
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25419900
+    description: "Release v1.0"
+  - type: doi
+    value: 10.5281/zenodo.25419899
+    description: "All versions"
 date-released: 2026-12-19
 license: MIT
-repository-code: "https://github.com/USER/fsor-worked-example"
+repository-code: "https://github.com/secruzes/fsor-worked-example"
 keywords:
   - mixed-integer linear programming
   - carbon-aware scheduling
