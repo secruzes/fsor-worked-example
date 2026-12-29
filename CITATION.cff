@@ -4,16 +4,16 @@ title: "FSOR worked example: joint workload placement and optical routing under 
 authors:
   - family-names: Cruzes
     given-names: Sergio
-version: 1.0.0
-doi: 10.5281/zenodo.25419900
+version: 1.1.0
+doi: 10.5281/zenodo.25419899
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.25419900
-    description: "Release v1.0"
   - type: doi
     value: 10.5281/zenodo.25419899
     description: "All versions"
-date-released: 2026-12-19
+  - type: doi
+    value: 10.5281/zenodo.25419900
+    description: "Release v1.0"
+date-released: 2026-12-29
 license: MIT
 repository-code: "https://github.com/secruzes/fsor-worked-example"
 keywords:

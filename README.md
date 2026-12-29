@@ -18,6 +18,7 @@ compares a carbon-only, a network-aware, and an FSOR-constrained schedule.
 | Emissions and constraint violations of the three schedules | Table 5 |
 | Rolling 24-hour re-solve and solve times for larger instances | Section 7.6, "Solve time" |
 | Per-hour placements of each schedule (`placements.csv`) | Figure 8b |
+| Sensitivity scenarios: backup site, site outage, twin validation capacity | Section 7.6, "Sensitivity" |
 
 Reference outputs from the runs reported in the paper are in `reference/`.
 
@@ -57,6 +58,12 @@ The first command writes `placements.csv`. The second also writes `results.json`
 tests use a 300 s time limit per instance, so the full run takes 15 to 20 minutes, and their
 solve times depend on the hardware.
 
+To run the sensitivity scenarios (about 10 s; writes `sensitivity.json`):
+
+```
+python3 sensitivity.py
+```
+
 To redraw the scenario figure from the placements:
 
 ```
@@ -72,6 +79,27 @@ python3 gen_fig_scenario.py fig_worked_example.svg placements.csv reference/resu
 | Jurisdiction violated (workload-hours) | 378 | 40 | 0 |
 | Optical link overloaded (site-hours) | 238 | 0 | 0 |
 | Water permit exceeded (days of 7) | 7 | 7 | 0 |
+
+## Sensitivity scenarios
+
+`sensitivity.py` imports `fsor_example.py` unchanged and varies only its inputs: it adds a
+backup site near the demand region, removes 20 MW of the 24 MW IT headroom at DE for 12 hours
+(slots 72 to 83, for example a cooling fault), and changes the number of migrations the twin
+can validate per slot. The outage is represented by a reservation workload pinned to DE. An
+unannounced outage becomes visible in the slot it starts; an announced one as soon as it enters
+the 24-hour look-ahead. All runs use the rolling 24-hour re-solve.
+
+| Scenario | Emissions (tCO2eq) | Migrations | Max per slot | Result |
+|---|---|---|---|---|
+| Reference (three sites) | 1,481.2 | 0 | 0 | as Table 5 |
+| Backup site added | 1,481.2 | 0 | 0 | backup unused |
+| Unannounced outage, 2 migrations per slot | 1,487.2 | 4 | 2 | limit binds at slots 72 and 84 |
+| Unannounced outage, 1 migration per slot | | | | FSOR empty at slot 72 |
+| Announced outage, 1 migration per slot | 1,487.7 | 4 | 1 | moves at slots 71, 72, 84, 85 |
+| Unannounced outage, no backup site | | | | FSOR empty at slot 72 |
+
+`fsor_example.py` is unchanged from release v1.0
+(SHA-256 `127853e6396d924c3c6306c0a712772382a3ddc8b0fcb563f08fd1f0c72be0d8`).
 
 ## Use of AI tools
 
