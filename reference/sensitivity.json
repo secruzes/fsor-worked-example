@@ -1,0 +1,76 @@
+{
+  "reference": {
+    "backup_site": false,
+    "outage": false,
+    "announced": false,
+    "max_moves_per_slot": 2,
+    "emissions_t": 1481.2,
+    "violations": 0.0,
+    "migrations": 0,
+    "max_migrations_in_a_slot": 0,
+    "migration_slots": [],
+    "inference_hours_at_backup": 0,
+    "solve_max_s": 0.01
+  },
+  "backup_site": {
+    "backup_site": true,
+    "outage": false,
+    "announced": false,
+    "max_moves_per_slot": 2,
+    "emissions_t": 1481.2,
+    "violations": 0.0,
+    "migrations": 0,
+    "max_migrations_in_a_slot": 0,
+    "migration_slots": [],
+    "inference_hours_at_backup": 0,
+    "solve_max_s": 0.013
+  },
+  "unannounced_M2": {
+    "backup_site": true,
+    "outage": true,
+    "announced": false,
+    "max_moves_per_slot": 2,
+    "emissions_t": 1487.2,
+    "violations": 0.0,
+    "migrations": 4,
+    "max_migrations_in_a_slot": 2,
+    "migration_slots": [
+      72,
+      84
+    ],
+    "inference_hours_at_backup": 24,
+    "solve_max_s": 0.013
+  },
+  "unannounced_M1": {
+    "backup_site": true,
+    "outage": true,
+    "announced": false,
+    "max_moves_per_slot": 1,
+    "fsor_empty_at_slot": 72
+  },
+  "announced_M1": {
+    "backup_site": true,
+    "outage": true,
+    "announced": true,
+    "max_moves_per_slot": 1,
+    "emissions_t": 1487.7,
+    "violations": 0.0,
+    "migrations": 4,
+    "max_migrations_in_a_slot": 1,
+    "migration_slots": [
+      71,
+      72,
+      84,
+      85
+    ],
+    "inference_hours_at_backup": 26,
+    "solve_max_s": 0.017
+  },
+  "unannounced_no_backup": {
+    "backup_site": false,
+    "outage": true,
+    "announced": false,
+    "max_moves_per_slot": 2,
+    "fsor_empty_at_slot": 72
+  }
+}
