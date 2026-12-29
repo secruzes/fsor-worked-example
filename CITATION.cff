@@ -11,6 +11,9 @@ identifiers:
     value: 10.5281/zenodo.25419899
     description: "All versions"
   - type: doi
+    value: 10.5281/zenodo.25768826
+    description: "Release v1.1"
+  - type: doi
     value: 10.5281/zenodo.25419900
     description: "Release v1.0"
 date-released: 2026-12-29

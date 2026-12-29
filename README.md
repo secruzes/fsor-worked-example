@@ -1,9 +1,10 @@
 # FSOR worked example
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25419900.svg)](https://doi.org/10.5281/zenodo.25419900)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25419899.svg)](https://doi.org/10.5281/zenodo.25419899)
 
-Archived release v1.0: [10.5281/zenodo.25419900](https://doi.org/10.5281/zenodo.25419900)
-(all versions: [10.5281/zenodo.25419899](https://doi.org/10.5281/zenodo.25419899)).
+All versions: [10.5281/zenodo.25419899](https://doi.org/10.5281/zenodo.25419899) (resolves to the latest release).
+Release v1.1: [10.5281/zenodo.25768826](https://doi.org/10.5281/zenodo.25768826);
+release v1.0: [10.5281/zenodo.25419900](https://doi.org/10.5281/zenodo.25419900).
 
 Code and data for the worked example in *AI Infrastructure Sovereignty* (S. Cruzes,
 manuscript submitted to Sustainable Computing: Informatics and Systems). The code solves the
